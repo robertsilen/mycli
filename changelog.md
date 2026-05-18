@@ -13,7 +13,7 @@ Bug Fixes
 
 Internal
 ---------
-* Factor `app_state.py`, `cli_args.py`, and `output.py` out of `main.py`.
+* Factor `main.py` into several files using mixins.
 
 
 1.72.1 (2026/05/11)
